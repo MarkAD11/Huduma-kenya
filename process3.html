@@ -1,0 +1,167 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Huduma Kenya - Service Requirements & Fulfillment</title>
+
+<style>
+/* Kenyan Flag Colors */
+.flag-black { height: 8px; background:#000; }
+.flag-white { height: 4px; background:#fff; }
+.flag-red { height: 8px; background:#BB0000; }
+.flag-green {
+    background:#006600;
+    padding:15px;
+    color:white;
+    display:flex;
+    align-items:center;
+    justify-content:space-between;
+}
+
+/* Basic Layout */
+body { font-family: Arial, sans-serif; background:#f4f4f4; margin:0; padding:0; }
+
+.container {
+    width: 60%;
+    margin: 30px auto;
+    background: white;
+    padding: 25px;
+    border-radius: 8px;
+    box-shadow: 0 0 8px rgba(0,0,0,0.25);
+}
+
+h2 {
+    color: #BB0000;
+    border-left: 6px solid #000;
+    padding-left: 10px;
+    margin-bottom: 15px;
+}
+
+label {
+    font-weight: bold;
+    margin-top: 12px;
+    display: block;
+}
+
+input, select, textarea {
+    width: 100%;
+    padding: 10px;
+    margin-top: 5px;
+    border-radius: 5px;
+    border: 1px solid #777;
+}
+
+button {
+    background: #000;
+    color: white;
+    padding: 12px 18px;
+    border: none;
+    border-radius: 5px;
+    margin-top: 20px;
+    font-size: 16px;
+    cursor: pointer;
+}
+button:hover { background:#BB0000; }
+
+.section {
+    border: 1px solid #ccc;
+    background: #fafafa;
+    padding: 15px;
+    margin-top: 15px;
+    border-radius: 5px;
+}
+
+.success-title {
+    color: #008000;
+    font-size: 22px;
+    font-weight: bold;
+}
+</style>
+
+</head>
+<body>
+
+<!-- Kenyan Flag Header -->
+<div class="flag-black"></div>
+<div class="flag-white"></div>
+<div class="flag-red"></div>
+<div class="flag-white"></div>
+
+<!-- Navbar -->
+<div class="flag-green">
+    <img src="huduma.png" height="50">
+    <div>
+        <a href="#" style="color:white; margin-left:25px;">Home</a>
+        <a href="#" style="color:white; margin-left:25px;">Services</a>
+        <a href="#" style="color:white; margin-left:25px;">Help</a>
+    </div>
+</div>
+
+<!-- =========================== -->
+<!--    PROCESS 3.2 - INPUT UI   -->
+<!-- =========================== -->
+
+<div class="container">
+    <h2>Process 3.2 - Check Service Requirements</h2>
+
+    <label>Service Category</label>
+    <select>
+        <option>National ID Replacement</option>
+        <option>Birth Certificate Application</option>
+        <option>KRA PIN Registration</option>
+        <option>Police Clearance</option>
+        <option>Business Registration</option>
+    </select>
+
+    <label>List Required Documents</label>
+    <textarea rows="3" placeholder="Enter documents required for this service..."></textarea>
+
+    <label>Upload Submitted Documents</label>
+    <input type="file" multiple>
+
+    <label>Verification Officer Comments</label>
+    <textarea rows="3" placeholder="Add notes or missing requirements..."></textarea>
+
+    <button>Verify Requirements</button>
+</div>
+
+<div style="height:40px;"></div>
+
+<!-- =========================== -->
+<!--    PROCESS 3.3 - OUTPUT UI  -->
+<!-- =========================== -->
+
+<div class="container">
+    <h2>Process 3.3 - Service Fulfillment</h2>
+
+    <div class="success-title">✔ Service Request Approved & Fulfilled</div>
+
+    <div class="section">
+        <strong>Service Completed:</strong> National ID Replacement<br>
+        <strong>Completion ID:</strong> HK-SRV-2025-44210<br>
+        <strong>Status:</strong> Fulfilled<br>
+        <strong>Date:</strong> 23 November 2025
+    </div>
+
+    <div class="section">
+        <strong>Citizen Details</strong><br><br>
+        Name: Jane Wanjiku<br>
+        ID Number: 28975463<br>
+        Phone: 0723456789<br>
+    </div>
+
+    <div class="section">
+        <strong>Fulfillment Details</strong>
+        <ul>
+            <li>The service has been successfully processed.</li>
+            <li>Your new document/record is available.</li>
+            <li>You will receive notifications via SMS or email.</li>
+        </ul>
+    </div>
+
+    <button>Download Service Receipt</button>
+    <button>Return to Dashboard</button>
+</div>
+
+</body>
+</html>

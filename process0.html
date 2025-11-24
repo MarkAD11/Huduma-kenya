@@ -1,0 +1,150 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Huduma Kenya - Citizen Login</title>
+
+<style>
+/* Kenyan Flag Colors */
+.flag-black { height: 8px; background:#000; }
+.flag-white { height: 4px; background:#fff; }
+.flag-red { height: 8px; background:#BB0000; }
+.flag-green {
+    background:#006600;
+    padding:15px;
+    color:white;
+    display:flex;
+    align-items:center;
+    justify-content:space-between;
+}
+
+/* Global Layout */
+body { 
+    font-family: Arial, sans-serif; 
+    background:#f4f4f4; 
+    margin:0; 
+    padding:0;
+}
+
+.container {
+    width: 40%;
+    margin: 40px auto;
+    background:white;
+    padding:25px;
+    border-radius:8px;
+    box-shadow:0 0 8px rgba(0,0,0,0.30);
+}
+
+h2 {
+    color:#BB0000;
+    border-left:6px solid #000;
+    padding-left:10px;
+}
+
+label {
+    font-weight:bold;
+    margin-top:12px;
+    display:block;
+}
+
+input {
+    width:100%;
+    padding:10px;
+    border-radius:5px;
+    border:1px solid #777;
+    margin-top:5px;
+}
+
+button {
+    background:#000;
+    color:white;
+    padding:12px 18px;
+    border:none;
+    border-radius:5px;
+    font-size:16px;
+    margin-top:20px;
+    cursor:pointer;
+}
+button:hover { background:#BB0000; }
+
+.error-box {
+    border:1px solid #BB0000;
+    background:#ffe5e5;
+    color:#BB0000;
+    padding:15px;
+    border-radius:5px;
+    margin-top:20px;
+}
+
+.error-title {
+    font-size:20px;
+    color:#BB0000;
+    font-weight:bold;
+}
+</style>
+
+</head>
+<body>
+
+<!-- Kenyan Flag Header -->
+<div class="flag-black"></div>
+<div class="flag-white"></div>
+<div class="flag-red"></div>
+<div class="flag-white"></div>
+
+<!-- Navbar -->
+<div class="flag-green">
+    <img src="huduma.png" height="50">
+    <div>
+        <a href="#" style="color:white; margin-left:25px;">Home</a>
+        <a href="#" style="color:white; margin-left:25px;">Services</a>
+        <a href="#" style="color:white; margin-left:25px;">Help</a>
+    </div>
+</div>
+
+<!-- ======================================= -->
+<!--     CITIZEN LOGIN SCREEN (INPUT UI)     -->
+<!-- ======================================= -->
+
+<div class="container">
+    <h2>Citizen Login</h2>
+
+    <label>National ID Number</label>
+    <input type="text" placeholder="Enter ID Number (e.g 28975463)">
+
+    <label>Password</label>
+    <input type="password" placeholder="Enter your password">
+
+    <button>Login</button>
+</div>
+
+<div style="height:40px;"></div>
+
+<!-- ======================================= -->
+<!--   ERROR / VALIDATION MESSAGE OUTPUT UI   -->
+<!-- ======================================= -->
+
+<div class="container">
+    <h2>Login Error</h2>
+
+    <div class="error-box">
+        <div class="error-title">⚠ Login Failed</div>
+        <p>
+            The ID number or password you entered is incorrect.  
+            Please check your details and try again.
+        </p>
+
+        <strong>Possible Issues:</strong>
+        <ul>
+            <li>Incorrect National ID number</li>
+            <li>Wrong password</li>
+            <li>Your account may not be registered</li>
+        </ul>
+    </div>
+
+    <button>Try Again</button>
+    <button style="background:#006600;">Register Account</button>
+</div>
+
+</body>
+</html>

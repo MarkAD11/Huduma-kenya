@@ -1,0 +1,220 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Huduma Kenya - Service Portal</title>
+
+<style>
+    body {
+        font-family: Arial, sans-serif;
+        background: #f4f4f4;
+        margin: 0;
+        padding: 0;
+    }
+
+    /* ====== NAVBAR WITH KENYAN FLAG COLORS ====== */
+    .flag-top {
+        width: 100%;
+        height: 8px;
+        background: #000000; /* Black */
+    }
+
+    .flag-middle {
+        width: 100%;
+        height: 8px;
+        background: #FFFFFF; /* White separator */
+    }
+
+    .flag-red {
+        width: 100%;
+        height: 12px;
+        background: #BB0000; /* Red */
+    }
+
+    .navbar {
+        background: #006600; /* Green */
+        padding: 15px;
+        color: white;
+        display: flex;
+        align-items: center;
+        justify-content: space-between;
+    }
+
+    .navbar img {
+        height: 55px;
+    }
+
+    .navbar a {
+        color: white;
+        margin-left: 25px;
+        text-decoration: none;
+        font-size: 16px;
+        font-weight: bold;
+    }
+
+    .navbar a:hover {
+        text-decoration: underline;
+    }
+
+    /* ====== MAIN CONTAINER ====== */
+    .container {
+        width: 65%;
+        margin: 30px auto;
+        background: white;
+        padding: 25px;
+        border-radius: 8px;
+        box-shadow: 0 0 8px rgba(0,0,0,0.2);
+    }
+
+    h2 {
+        color: #BB0000; /* Red heading */
+        margin-bottom: 10px;
+        border-left: 6px solid #000000;
+        padding-left: 10px;
+    }
+
+    label {
+        font-weight: bold;
+        margin-top: 12px;
+        display: block;
+    }
+
+    input, select, textarea {
+        width: 100%;
+        padding: 10px;
+        margin-top: 5px;
+        border-radius: 5px;
+        border: 1px solid #777;
+    }
+
+    button {
+        background: #000000;
+        color: white;
+        padding: 12px 18px;
+        border: none;
+        border-radius: 5px;
+        font-size: 16px;
+        margin-top: 20px;
+        cursor: pointer;
+    }
+
+    button:hover {
+        background: #BB0000;
+    }
+
+    /* ====== OUTPUT SECTION ====== */
+    .section {
+        background: #fafafa;
+        border: 1px solid #ccc;
+        padding: 15px;
+        margin-top: 15px;
+        border-radius: 5px;
+    }
+
+    .success-title {
+        color: #006600;
+        font-size: 22px;
+        font-weight: bold;
+    }
+</style>
+
+</head>
+<body>
+
+<!-- ====== FLAG STRIPES ====== -->
+<div class="flag-top"></div>
+<div class="flag-middle"></div>
+<div class="flag-red"></div>
+<div class="flag-middle"></div>
+
+<!-- ====== NAVIGATION BAR ====== -->
+<div class="navbar">
+    <img src="huduma.png" alt="Huduma Kenya Logo"> 
+    <div>
+        <a href="#">Home</a>
+        <a href="#">Services</a>
+        <a href="#">FAQs</a>
+        <a href="#">Login</a>
+    </div>
+</div>
+
+<!-- ===================================================== -->
+<!-- =============== INPUT UI SECTION ===================== -->
+<!-- ===================================================== -->
+
+<div class="container">
+    <h2>Submit a Service Request</h2>
+
+    <label>Select Service Category</label>
+    <select>
+        <option>National ID</option>
+        <option>Birth Certificate</option>
+        <option>KRA PIN</option>
+        <option>Police Clearance</option>
+        <option>Social Services</option>
+        <option>Business Registration</option>
+    </select>
+
+    <label>Full Name</label>
+    <input type="text">
+
+    <label>ID Number</label>
+    <input type="text">
+
+    <label>Phone Number</label>
+    <input type="text">
+
+    <label>Email Address</label>
+    <input type="email">
+
+    <label>Service Description</label>
+    <textarea rows="4"></textarea>
+
+    <label>Upload Required Documents</label>
+    <input type="file">
+
+    <label>Additional Notes (Optional)</label>
+    <textarea rows="3"></textarea>
+
+    <button>Submit Request</button>
+</div>
+
+<!-- ===================================================== -->
+<!-- =============== OUTPUT UI SECTION ==================== -->
+<!-- ===================================================== -->
+
+<div class="container">
+    <h2>Service Request Acknowledgment</h2>
+
+    <div class="success-title">✔ Your Service Request Has Been Received</div>
+
+    <div class="section">
+        <strong>Request Reference Number:</strong> HK-REQ-2025-103892<br>
+        <strong>Date Submitted:</strong> 21 November 2025<br>
+        <strong>Service Category:</strong> National ID Replacement<br>
+        <strong>Status:</strong> Pending Verification
+    </div>
+
+    <div class="section">
+        <strong>Applicant Details</strong><br><br>
+        Name: John Mwangi<br>
+        ID Number: 23456789<br>
+        Phone: 0712-345-678<br>
+        Email: johnmwangi@example.com
+    </div>
+
+    <div class="section">
+        <strong>Next Steps</strong>
+        <ul>
+            <li>Your request is now being verified.</li>
+            <li>You will receive an SMS/email once verification is complete.</li>
+            <li>Track your status under “My Requests”.</li>
+        </ul>
+    </div>
+
+    <button>Download Receipt</button>
+    <button>Track My Request</button>
+</div>
+
+</body>
+</html>

@@ -1,0 +1,184 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Huduma Kenya - Feedback Module</title>
+
+<style>
+/* Kenyan Flag Colors */
+.flag-black { height: 8px; background:#000; }
+.flag-white { height: 4px; background:#fff; }
+.flag-red { height: 8px; background:#BB0000; }
+.flag-green {
+    background:#006600;
+    padding:15px;
+    color:white;
+    display:flex;
+    align-items:center;
+    justify-content:space-between;
+}
+
+/* Global Layout */
+body { 
+    font-family: Arial, sans-serif;
+    background:#f4f4f4;
+    margin:0; 
+    padding:0; 
+}
+
+.container {
+    width: 60%;
+    margin: 30px auto;
+    background:white;
+    padding:25px;
+    border-radius:8px;
+    box-shadow:0 0 8px rgba(0,0,0,0.25);
+}
+
+h2 {
+    color:#BB0000;
+    border-left:6px solid #000;
+    padding-left:10px;
+    margin-bottom:15px;
+}
+
+label {
+    font-weight:bold;
+    margin-top:12px;
+    display:block;
+}
+
+input, select, textarea {
+    width:100%;
+    padding:10px;
+    margin-top:5px;
+    border-radius:5px;
+    border:1px solid #777;
+}
+
+button {
+    background:#000;
+    color:white;
+    padding:12px 18px;
+    border:none;
+    border-radius:5px;
+    font-size:16px;
+    margin-top:20px;
+    cursor:pointer;
+}
+button:hover { background:#BB0000; }
+
+.section {
+    border:1px solid #ccc;
+    background:#fafafa;
+    padding:15px;
+    margin-top:15px;
+    border-radius:5px;
+}
+
+.success-title {
+    color:#008000;
+    font-size:22px;
+    font-weight:bold;
+}
+</style>
+
+</head>
+<body>
+
+<!-- Kenyan Flag Header -->
+<div class="flag-black"></div>
+<div class="flag-white"></div>
+<div class="flag-red"></div>
+<div class="flag-white"></div>
+
+<!-- Navbar -->
+<div class="flag-green">
+    <img src="huduma.png" height="50">
+    <div>
+        <a href="#" style="color:white; margin-left:25px;">Home</a>
+        <a href="#" style="color:white; margin-left:25px;">Services</a>
+        <a href="#" style="color:white; margin-left:25px;">Help</a>
+    </div>
+</div>
+
+<!-- =============================== -->
+<!--      PROCESS 5.0 – INPUT UI     -->
+<!-- =============================== -->
+
+<div class="container">
+    <h2>Process 5.0 – Citizen Feedback Submission</h2>
+
+    <label>Citizen Name</label>
+    <input type="text" placeholder="Enter your full name">
+
+    <label>Phone Number</label>
+    <input type="text" placeholder="e.g 0712345678">
+
+    <label>Service Used</label>
+    <select>
+        <option>National ID Services</option>
+        <option>Birth Certificate</option>
+        <option>NHIF Services</option>
+        <option>KRA Services</option>
+        <option>Police Clearance</option>
+        <option>Business Registration</option>
+    </select>
+
+    <label>Rate Your Experience</label>
+    <select>
+        <option>Excellent</option>
+        <option>Good</option>
+        <option>Average</option>
+        <option>Poor</option>
+        <option>Very Poor</option>
+    </select>
+
+    <label>Your Feedback</label>
+    <textarea rows="4" placeholder="Write your comments or complaint..."></textarea>
+
+    <button>Submit Feedback</button>
+</div>
+
+<div style="height:40px;"></div>
+
+<!-- =============================== -->
+<!--      PROCESS 5.0 – OUTPUT UI    -->
+<!-- =============================== -->
+
+<div class="container">
+    <h2>Process 5.0 – Feedback Processing Output</h2>
+
+    <div class="success-title">✔ Feedback Successfully Submitted</div>
+
+    <div class="section">
+        <strong>Feedback ID:</strong> HK-FDB-2025-11872<br>
+        <strong>Citizen Name:</strong> John Mwangi<br>
+        <strong>Phone:</strong> 0712345678<br>
+        <strong>Service:</strong> National ID Services<br>
+        <strong>Rating:</strong> Good
+    </div>
+
+    <div class="section">
+        <strong>Submitted Feedback:</strong>
+        <p>
+            “The service was fast but the waiting area was crowded.
+            Kindly improve queue management.”
+        </p>
+    </div>
+
+    <div class="section">
+        <strong>System Response:</strong>
+        <ul>
+            <li>Your feedback has been logged for review.</li>
+            <li>Huduma Kenya officers will act on the issue.</li>
+            <li>You will receive follow-up notifications if needed.</li>
+        </ul>
+    </div>
+
+    <button>Download Feedback Report</button>
+    <button>Return to Dashboard</button>
+</div>
+
+</body>
+</html>
